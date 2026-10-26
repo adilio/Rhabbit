@@ -37,6 +37,9 @@
     "@opentelemetry/core": "^2.11.0",
     "gaxios": {
       "uuid": "^14.0.1"
+    },
+    "@firebase/firestore": {
+      "@grpc/grpc-js": "^1.14.5"
     }
   }
 }
