@@ -19,7 +19,7 @@
     "firebase": "^11.10.0",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
-    "react-router": "^8.3.0",
+    "react-router": "^8.5.1",
     "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
   },
   "devDependencies": {
@@ -40,6 +40,9 @@
     },
     "@firebase/firestore": {
       "@grpc/grpc-js": "^1.14.5"
-    }
+    },
+    "tar@<8.0.2": "^8.1.8",
+    "minimatch@>=7.0.0 <11.0.10": "^11.0.12",
+    "glob@>=10.0.0 <14.0.6": "^14.0.9"
   }
 }
